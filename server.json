@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.capmasa/mimet",
+  "title": "mimet",
+  "description": "Stream production user hesitation and masked page copy into Cursor and Claude Code via Remote MCP.",
+  "websiteUrl": "https://mimet.dev",
+  "repository": {
+    "url": "https://github.com/capmasa/mimet-public",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mimet.dev/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token (Bearer mcp_sk_...) from https://mimet.dev/dashboard",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
