@@ -47,6 +47,8 @@ let path = '';
 let visible = false;
 let mode: string | null;
 let map: string | undefined;
+/** 最後に閉じたブロック（/v2/voice.js が添付する「直前のブロック」の代わり） */
+let last = '';
 
 // ---------------------------------------------------------------- active time
 
@@ -117,6 +119,7 @@ const shut = (b: Block, by: Dir) => {
   const x = b.x;
   if (!x) return;
   b.x = undefined;
+  last = b.id;
   x.e = now();
   x.a = clock(x.e) - x.a;
   x.out = by;
@@ -128,6 +131,15 @@ export const closeAll = () => {
   measureAll();
   clock(now());
   blocks.forEach((b) => shut(b, 'x'));
+};
+
+/** いま画面を最も占めているブロック。無ければ最後に閉じたブロック（/v2/voice.js 用）。 */
+export const current = (): string => {
+  let id = last;
+  let c = -1;
+  measureAll();
+  blocks.forEach((b) => b.x && b.x.c > c && ((c = b.x.c), (id = b.id)));
+  return id;
 };
 
 /** 見えているのに閉じているブロックを開き直す。 */

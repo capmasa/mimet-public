@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { TRACKER_GZIP_BUDGET_BYTES, TRACKER_V1_GZIP_BUDGET_BYTES } from '@repo/shared';
-import { bundleTracker, findContractViolations, LICENSE_BANNER } from '../scripts/bundle';
+import { TRACKER_GZIP_BUDGET_BYTES, TRACKER_V1_GZIP_BUDGET_BYTES, VOICE_GZIP_BUDGET_BYTES } from '@repo/shared';
+import { bundleTracker, bundleVoice, findContractViolations, LICENSE_BANNER, VOICE_LICENSE_BANNER } from '../scripts/bundle';
 
 describe('tracker bundle', () => {
   it(`gzip 後 ${TRACKER_V1_GZIP_BUDGET_BYTES} B 以下で、MIT バナー付きの IIFE になる`, async () => {
@@ -30,5 +30,24 @@ describe('版ごとの成果物', () => {
     expect(v2.code.startsWith(LICENSE_BANNER)).toBe(true);
     expect(v2.code).toMatch(/block_view/);
     expect(v1.code).not.toMatch(/block_view|scroll_turn|field_focus|pointerover|IntersectionObserver|data-mt-block|__V2__/);
+  });
+});
+
+describe('voice bundle', () => {
+  it(`gzip 後 ${VOICE_GZIP_BUDGET_BYTES} B 以下・MIT バナー付き IIFE・契約違反なし（.value / application/json）`, async () => {
+    const { code, gzipBytes } = await bundleVoice();
+    expect(gzipBytes).toBeLessThanOrEqual(VOICE_GZIP_BUDGET_BYTES);
+    expect(code.startsWith(VOICE_LICENSE_BANNER)).toBe(true);
+    expect(code).not.toMatch(/\bexport\b|\bimport\b/);
+    expect(findContractViolations(code)).toEqual([]);
+    expect(code).not.toMatch(/localStorage|cookie|FormData/);
+    expect(code).toMatch(/data-mt-ignore/);
+  });
+
+  it('tracker 本体には voice のコードが入らない（v2 は __mtv だけを公開）', async () => {
+    const [v1, v2] = await Promise.all([bundleTracker(1), bundleTracker(2)]);
+    expect(v2.code).toMatch(/__mtv/);
+    expect(v1.code).not.toMatch(/__mtv/);
+    for (const { code } of [v1, v2]) expect(code).not.toMatch(/__mtvoice|api\/v1\/voice/);
   });
 });

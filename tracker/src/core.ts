@@ -516,5 +516,7 @@ export function start(s = d.currentScript) {
   if (o && o.i && n - o.l <= SESSION_IDLE_TIMEOUT_MS) st = o;
   else begin(n);
   g.trackConversion = conv;
+  // 同じタブの /v2/voice.js が、送信時に session_id と直前の block_id を添付するために読む
+  if (__V2__) g.__mtv = () => [st.i, blocks.current()];
   (g.requestIdleCallback || setTimeout)(listen);
 }
