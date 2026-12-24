@@ -1,0 +1,8 @@
+{
+  "name": "mimet",
+  "version": "0.1.0",
+  "description": "Find the line of code behind a control visitors click again and again.",
+  "homepage": "https://mimet.dev",
+  "repository": "https://github.com/capmasa/mimet-public",
+  "license": "MIT"
+}

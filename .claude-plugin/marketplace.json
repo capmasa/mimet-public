@@ -1,0 +1,11 @@
+{
+  "name": "mimet",
+  "owner": { "name": "mimet" },
+  "plugins": [
+    {
+      "name": "mimet",
+      "source": "./",
+      "description": "Find the line of code behind a control visitors click again and again. Works on any behavior export; no account needed."
+    }
+  ]
+}

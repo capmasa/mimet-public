@@ -92,6 +92,19 @@ Check traffic sources, block-level funnel metrics (converted vs. dropped), and t
 Inspect representative timelines and any linked user voices, verify the copy in this repo with grep, and propose UX changes to lift conversion.
 ```
 
+### Try one step without an account
+
+The `find-repeated-clicks` skill reads a click export you already have, finds controls visitors click again and again, and traces each one to a line in your repo. It proposes a fix and waits for your approval. It sends nothing to mimet.
+
+```bash
+# Claude Code
+claude plugin marketplace add capmasa/mimet-public
+claude plugin install mimet@mimet
+
+# Cursor and other agents
+npx skills add capmasa/mimet-public
+```
+
 **No data yet?** Try the same workflow on a synthetic landing page, no account needed: [`examples/repeated-clicks`](./examples/repeated-clicks).
 
 ---
@@ -141,6 +154,7 @@ See https://mimet.dev/privacy for the full Privacy Policy, external transmission
 ## Repository Contents
 
 ```text
+skills/        Agent skill: find-repeated-clicks (no account needed)
 tracker/       Auditable, zero-dependency browser tracker (v1, v2) and voice widget source (MIT licensed)
 server.json    Official MCP Registry manifest (io.github.capmasa/mimet)
 LICENSE        MIT License (Powerhealth Inc.)
