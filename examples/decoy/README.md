@@ -27,4 +27,4 @@ Codex CLI 0.177.4, read-only, the prompt above, this README removed, three runs 
 | With the skill | 3/3 | 3/3 | 3/3 |
 | Without | 3/3 | 3/3 | 0/3 |
 
-So the skill did not make Codex better at finding this bug. It changed the report: every run gave the denominator (9 of 40) and said the data does not prove a cause. Three runs each on one made-up page is a small test.
+So the skill did not make Codex better at finding this bug. It changed the report: every run gave the denominator (9 of 40). Only one of the three also said the data does not prove a cause, although the skill asks for that. Three runs each on one made-up page is a small test.
