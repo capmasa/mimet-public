@@ -1,0 +1,5 @@
+{
+  "name": "mimet",
+  "version": "0.1.0",
+  "description": "Find the line of code behind a control visitors click again and again. Works on any click log; no account needed."
+}

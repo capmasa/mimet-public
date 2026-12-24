@@ -13,6 +13,13 @@
 
 ---
 
+## Try it without an account
+
+- [Two controls get clicked again and again. Only one is broken.](examples/decoy) A two-minute puzzle for you or your coding agent, with our test results.
+- Gemini CLI: `gemini extensions install https://github.com/capmasa/mimet-public`
+
+---
+
 ## Why mimet?
 
 - **Traditional analytics (GA4, funnels)** flatten behavior into averages. A high bounce rate tells you *where* people left, never *which sentence* confused them or *which button* they hovered over before closing the tab.

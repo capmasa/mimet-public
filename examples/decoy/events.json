@@ -1,0 +1,895 @@
+{
+ "sessions": [
+  {
+   "id": "s01",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "events": []
+  },
+  {
+   "id": "s12",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "events": [
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "events": [
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "events": []
+  },
+  {
+   "id": "s19",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "events": []
+  },
+  {
+   "id": "s25",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "events": []
+  },
+  {
+   "id": "s32",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "events": [
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "tour",
+     "label": "Next"
+    },
+    {
+     "type": "click",
+     "section": "hero",
+     "label": "Start free"
+    },
+    {
+     "type": "conversion"
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "events": [
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    },
+    {
+     "type": "click",
+     "section": "pricing",
+     "label": "Choose Team"
+    }
+   ]
+  }
+ ]
+}
