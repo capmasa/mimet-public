@@ -92,6 +92,8 @@ Check traffic sources, block-level funnel metrics (converted vs. dropped), and t
 Inspect representative timelines and any linked user voices, verify the copy in this repo with grep, and propose UX changes to lift conversion.
 ```
 
+**No data yet?** Try the same workflow on a synthetic landing page, no account needed: [`examples/repeated-clicks`](./examples/repeated-clicks).
+
 ---
 
 ## Remote MCP Reference

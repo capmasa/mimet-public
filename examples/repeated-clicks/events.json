@@ -1,0 +1,1045 @@
+{
+ "note": "合成データ。実在の利用者の記録ではない",
+ "period": "2026-12-17〜2026-12-23",
+ "sessions": [
+  {
+   "started_at": "2026-12-19T17:26:00+09:00",
+   "events": [
+    {
+     "t": 4.1,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.3,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 11.3,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s01"
+  },
+  {
+   "started_at": "2026-12-20T08:05:00+09:00",
+   "events": [
+    {
+     "t": 6.7,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 11.8,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 12.4,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 12.9,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 13.1,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 13.4,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s02"
+  },
+  {
+   "started_at": "2026-12-19T16:31:00+09:00",
+   "events": [
+    {
+     "t": 2.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 3.8,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 5.9,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s03"
+  },
+  {
+   "started_at": "2026-12-17T19:31:00+09:00",
+   "events": [
+    {
+     "t": 3.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 6.8,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 12.4,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s04"
+  },
+  {
+   "started_at": "2026-12-20T12:39:00+09:00",
+   "events": [
+    {
+     "t": 2.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 5.9,
+     "type": "click",
+     "section": "hero",
+     "label": "無料で始める",
+     "href": "/signup"
+    },
+    {
+     "t": 7.4,
+     "type": "conversion",
+     "section": "hero"
+    }
+   ],
+   "session_id": "s05"
+  },
+  {
+   "started_at": "2026-12-20T05:42:00+09:00",
+   "events": [
+    {
+     "t": 6.3,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 11.6,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s06"
+  },
+  {
+   "started_at": "2026-12-21T08:05:00+09:00",
+   "events": [
+    {
+     "t": 6.2,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.8,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 9.2,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 9.5,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 9.8,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s07"
+  },
+  {
+   "started_at": "2026-12-19T12:30:00+09:00",
+   "events": [
+    {
+     "t": 2.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 5.9,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 9.3,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s08"
+  },
+  {
+   "started_at": "2026-12-19T17:35:00+09:00",
+   "events": [
+    {
+     "t": 2.1,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 7.8,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s09"
+  },
+  {
+   "started_at": "2026-12-17T19:22:00+09:00",
+   "events": [
+    {
+     "t": 5.4,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 10.9,
+     "type": "click",
+     "section": "hero",
+     "label": "無料で始める",
+     "href": "/signup"
+    },
+    {
+     "t": 16.7,
+     "type": "conversion",
+     "section": "hero"
+    }
+   ],
+   "session_id": "s10"
+  },
+  {
+   "started_at": "2026-12-23T08:49:00+09:00",
+   "events": [
+    {
+     "t": 5.9,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 11.5,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s11"
+  },
+  {
+   "started_at": "2026-12-19T02:42:00+09:00",
+   "events": [
+    {
+     "t": 5.0,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 10.1,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s12"
+  },
+  {
+   "started_at": "2026-12-18T23:38:00+09:00",
+   "events": [
+    {
+     "t": 2.0,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 5.4,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 7.5,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s13"
+  },
+  {
+   "started_at": "2026-12-17T20:29:00+09:00",
+   "events": [
+    {
+     "t": 2.7,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 7.6,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 10.3,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s14"
+  },
+  {
+   "started_at": "2026-12-23T11:57:00+09:00",
+   "events": [
+    {
+     "t": 6.7,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.4,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 10.7,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s15"
+  },
+  {
+   "started_at": "2026-12-19T01:00:00+09:00",
+   "events": [
+    {
+     "t": 5.0,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 7.1,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s16"
+  },
+  {
+   "started_at": "2026-12-17T18:07:00+09:00",
+   "events": [
+    {
+     "t": 6.1,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.4,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 14.4,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s17"
+  },
+  {
+   "started_at": "2026-12-23T10:25:00+09:00",
+   "events": [
+    {
+     "t": 6.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 11.0,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 16.3,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s18"
+  },
+  {
+   "started_at": "2026-12-22T07:40:00+09:00",
+   "events": [
+    {
+     "t": 7.0,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 10.5,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 11.0,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 11.5,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 11.8,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s19"
+  },
+  {
+   "started_at": "2026-12-21T18:55:00+09:00",
+   "events": [
+    {
+     "t": 6.7,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 10.7,
+     "type": "click",
+     "section": "hero",
+     "label": "無料で始める",
+     "href": "/signup"
+    },
+    {
+     "t": 15.8,
+     "type": "conversion",
+     "section": "hero"
+    }
+   ],
+   "session_id": "s20"
+  },
+  {
+   "started_at": "2026-12-21T10:38:00+09:00",
+   "events": [
+    {
+     "t": 6.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 9.3,
+     "type": "click",
+     "section": "hero",
+     "label": "無料で始める",
+     "href": "/signup"
+    },
+    {
+     "t": 10.1,
+     "type": "conversion",
+     "section": "hero"
+    }
+   ],
+   "session_id": "s21"
+  },
+  {
+   "started_at": "2026-12-19T14:07:00+09:00",
+   "events": [
+    {
+     "t": 2.1,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 3.2,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 4.9,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s22"
+  },
+  {
+   "started_at": "2026-12-22T23:13:00+09:00",
+   "events": [
+    {
+     "t": 5.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.8,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 11.0,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s23"
+  },
+  {
+   "started_at": "2026-12-19T16:41:00+09:00",
+   "events": [
+    {
+     "t": 6.0,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 11.0,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 13.6,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s24"
+  },
+  {
+   "started_at": "2026-12-21T13:31:00+09:00",
+   "events": [
+    {
+     "t": 2.2,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.0,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s25"
+  },
+  {
+   "started_at": "2026-12-19T21:07:00+09:00",
+   "events": [
+    {
+     "t": 3.5,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 5.2,
+     "type": "click",
+     "section": "hero",
+     "label": "無料で始める",
+     "href": "/signup"
+    },
+    {
+     "t": 8.4,
+     "type": "conversion",
+     "section": "hero"
+    }
+   ],
+   "session_id": "s26"
+  },
+  {
+   "started_at": "2026-12-19T21:19:00+09:00",
+   "events": [
+    {
+     "t": 2.3,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 5.2,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 5.5,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 5.7,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 6.1,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s27"
+  },
+  {
+   "started_at": "2026-12-22T07:36:00+09:00",
+   "events": [
+    {
+     "t": 4.3,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 7.2,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s28"
+  },
+  {
+   "started_at": "2026-12-20T20:03:00+09:00",
+   "events": [
+    {
+     "t": 6.4,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.8,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 10.2,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s29"
+  },
+  {
+   "started_at": "2026-12-21T12:13:00+09:00",
+   "events": [
+    {
+     "t": 5.9,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 7.8,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s30"
+  },
+  {
+   "started_at": "2026-12-20T20:01:00+09:00",
+   "events": [
+    {
+     "t": 3.5,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 6.0,
+     "type": "click",
+     "section": "hero",
+     "label": "無料で始める",
+     "href": "/signup"
+    },
+    {
+     "t": 7.6,
+     "type": "conversion",
+     "section": "hero"
+    }
+   ],
+   "session_id": "s31"
+  },
+  {
+   "started_at": "2026-12-21T14:51:00+09:00",
+   "events": [
+    {
+     "t": 5.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.6,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s32"
+  },
+  {
+   "started_at": "2026-12-20T19:40:00+09:00",
+   "events": [
+    {
+     "t": 4.7,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 10.2,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 10.4,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 10.6,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 10.9,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 11.4,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 11.8,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s33"
+  },
+  {
+   "started_at": "2026-12-20T11:36:00+09:00",
+   "events": [
+    {
+     "t": 2.3,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.2,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 11.2,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s34"
+  },
+  {
+   "started_at": "2026-12-19T09:02:00+09:00",
+   "events": [
+    {
+     "t": 3.9,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 7.9,
+     "type": "block_view",
+     "section": "features"
+    }
+   ],
+   "session_id": "s35"
+  },
+  {
+   "started_at": "2026-12-19T11:04:00+09:00",
+   "events": [
+    {
+     "t": 3.9,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 5.8,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 6.3,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 6.6,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 6.9,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 7.4,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s36"
+  },
+  {
+   "started_at": "2026-12-17T15:53:00+09:00",
+   "events": [
+    {
+     "t": 5.1,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 7.3,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 7.6,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 7.9,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 8.2,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 8.7,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 9.3,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    }
+   ],
+   "session_id": "s37"
+  },
+  {
+   "started_at": "2026-12-20T16:54:00+09:00",
+   "events": [
+    {
+     "t": 5.8,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 7.6,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 8.0,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 8.3,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 8.7,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 9.0,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 9.3,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 14.2,
+     "type": "click",
+     "section": "hero",
+     "label": "無料で始める",
+     "href": "/signup"
+    },
+    {
+     "t": 15.4,
+     "type": "conversion",
+     "section": "hero"
+    }
+   ],
+   "session_id": "s38"
+  },
+  {
+   "started_at": "2026-12-20T11:51:00+09:00",
+   "events": [
+    {
+     "t": 6.9,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.0,
+     "type": "block_view",
+     "section": "pricing"
+    },
+    {
+     "t": 8.4,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 8.7,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 9.2,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 9.7,
+     "type": "click",
+     "section": "pricing",
+     "label": "無料で始める",
+     "href": null
+    },
+    {
+     "t": 11.9,
+     "type": "click",
+     "section": "hero",
+     "label": "無料で始める",
+     "href": "/signup"
+    },
+    {
+     "t": 17.6,
+     "type": "conversion",
+     "section": "hero"
+    }
+   ],
+   "session_id": "s39"
+  },
+  {
+   "started_at": "2026-12-22T09:51:00+09:00",
+   "events": [
+    {
+     "t": 6.5,
+     "type": "block_view",
+     "section": "hero"
+    },
+    {
+     "t": 8.9,
+     "type": "block_view",
+     "section": "features"
+    },
+    {
+     "t": 11.9,
+     "type": "block_view",
+     "section": "pricing"
+    }
+   ],
+   "session_id": "s40"
+  }
+ ]
+}
