@@ -1,5 +1,7 @@
 # mimet
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-capmasa-mimet-public-eff320c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-capmasa-mimet-public-eff320c3)
+
 **See why users drop off. Fix it in your editor.**
 
 `mimet` captures fine-grained user behavior alongside live page copy, ranks recurring friction patterns by conversion impact, and brings evidence-backed UX hypotheses straight into **Cursor** and **Claude Code** via **Remote MCP**.
