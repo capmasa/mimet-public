@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find rage clicks and dead buttons, and the line of code behind them</title>
+<meta name="description" content="Turn repeated clicks on a landing page into one checked line of code, from Claude Code or Cursor. Try it on sample data with no account, or on your own click export.">
+<meta name="google-site-verification" content="JTBRqnzkDa8XSxAXhV05K3M-98sITsAeAVKg_fEKMo0">
+<link rel="canonical" href="https://capmasa.github.io/mimet-public/">
+<meta property="og:title" content="Find rage clicks and dead buttons, and the line of code behind them"><meta property="og:type" content="article"><meta property="og:url" content="https://capmasa.github.io/mimet-public/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Find rage clicks and dead buttons, and the line of code behind them","url":"https://capmasa.github.io/mimet-public/","datePublished":"2026-12-29","dateModified":"2026-12-29","inLanguage":"en"}</script>
+<style>:root{color-scheme:light dark;--b:#fbfaf7;--t:#23211d;--s:#6a655b;--l:#d9d4c8;--c:#fff;--a:#1f5a4c;--o:#fff}@media(prefers-color-scheme:dark){:root{--b:#1b1c1a;--t:#eceae3;--s:#aaa598;--l:#3b3c37;--c:#242622;--a:#8fd0bd;--o:#12211c}}*{box-sizing:border-box}body{margin:0;background:var(--b);color:var(--t);font:17px/1.7 system-ui,sans-serif}main{max-width:660px;margin:auto;padding:40px 16px 72px}h1{font-size:28px;line-height:1.35;text-wrap:balance}h2{font-size:20px;margin:40px 0 10px}pre{background:var(--c);border:1px solid var(--l);border-radius:10px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 ui-monospace,monospace}code{font:.88em ui-monospace,monospace}.s{color:var(--s)}a{color:inherit}.b{display:inline-block;background:var(--a);color:var(--o);padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600;margin:4px 8px 4px 0}li{margin:0 0 8px}</style></head><body><main>
+<h1>Find rage clicks and dead buttons, and the line of code behind them</h1>
+<p class="s">A visitor who clicks the same button three times is telling you something. Heatmaps show where. This shows how to get from there to the line in your repo, inside Claude Code or Cursor.</p>
+<p><a class="b" href="#try">Try it on sample data</a> <a href="#own">Use it on your own site</a></p>
+<h2>Repeated clicks are not always a problem</h2>
+<p>On our made-up sample page, <code>Next</code> had the most repeated clicks: 17 of 40 sessions. It is a five-slide tour, so that is normal use. <code>Choose Team</code> had 9 of 40, and that one is broken: when no seats are left or the request fails, nothing visible happens.</p>
+<p>So counting is only the first step. Then ask three things:</p>
+<ol><li>Is clicking it several times normal? (next, plus, carousel)</li><li>What does the code do on a click when the request is slow, empty or failing?</li><li>Did the people who clicked repeatedly sign up less often, and are there enough of them to say so?</li></ol>
+<h2 id="try">Try it with no account</h2>
+<p>The page and all 40 sessions are synthetic. Nothing is sent to us.</p>
+<pre>git clone https://github.com/capmasa/mimet-public
+cd mimet-public/examples/decoy</pre>
+<p>Then ask your coding agent:</p>
+<pre>Visitors on this page do not sign up. The click log is events.json and the source is in page/.
+Which control should we fix first, and what is wrong with it? Read only, do not edit.</pre>
+<p><a href="https://github.com/capmasa/mimet-public/tree/main/examples/decoy">See the exercise and what happened in our tests</a></p>
+<h2>Already have a click export?</h2>
+<p>The free <code>find-repeated-clicks</code> skill counts repeated clicks per session, finds each control in your repo, and proposes a fix. It asks before it edits.</p>
+<pre># Claude Code
+claude plugin marketplace add capmasa/mimet-public
+claude plugin install mimet@mimet
+
+# Cursor and other agents
+npx skills add capmasa/mimet-public</pre>
+<p class="s">In our small test the skill did not make the agent better at finding the bug: it was right 3 of 3 times with and without it. What changed was the report. With the skill, every answer said how many sessions out of how many.</p>
+<h2 id="own">No click data yet?</h2>
+<p>mimet records how visitors read, hesitate and click next to the text they saw, groups what repeats, and gives it to Cursor or Claude Code over MCP. One script tag, 6.7 KB gzipped. It doesn't read what people type into forms and sets no cookies. The free plan covers one project and up to 3,000 sessions a month.</p>
+<p><a class="b" href="https://mimet.dev/?utm_source=ghpages&amp;utm_medium=docs&amp;utm_content=rageclicks">See mimet and set it up</a></p>
+<p>The tag sends behavior data and on-page copy to mimet, so tell your visitors and get any consent you need. <a href="https://mimet.dev/privacy">What it records</a>.</p>
+<p class="s">This page is by the makers of mimet and was written with an AI agent. It has no tracking of its own; the link above only carries a tag that says you came from here. GitHub hosts it and receives normal connection records.</p>
+</main></body></html>

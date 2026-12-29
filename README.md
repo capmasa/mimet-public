@@ -16,6 +16,7 @@
 ## Try it without an account
 
 - [Two controls get clicked again and again. Only one is broken.](examples/decoy) A two-minute puzzle for you or your coding agent, with our test results.
+- [Find rage clicks and dead buttons, and the line of code behind them](https://capmasa.github.io/mimet-public/): the short guide.
 - Gemini CLI: `gemini extensions install https://github.com/capmasa/mimet-public`
 
 ---
